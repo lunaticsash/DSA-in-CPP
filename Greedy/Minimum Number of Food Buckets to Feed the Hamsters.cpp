@@ -6,6 +6,7 @@ public:
     int minimumBuckets(string hamsters) {
         int n = hamsters.size();
         int food = 0;
+        //
 
         for(int i = 0; i < n; i++) {
 
